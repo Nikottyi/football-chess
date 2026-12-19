@@ -1,0 +1,2 @@
+FOOTBALL CHESS v1.2
+Open index.html in a desktop browser for offline local play. On iPhone the Files/ChatGPT previews may not execute JavaScript. To install as an iPhone PWA, publish all five web files together on an HTTPS static host (e.g. GitHub Pages), visit the resulting URL in Safari, then use Share > Add to Home Screen. Load once online so the service worker can cache the game. No server or account is needed for local games after installation. No online multiplayer or rating calibration. Bot ratings are nominal, not measured.
